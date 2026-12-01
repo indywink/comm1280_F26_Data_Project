@@ -1,0 +1,418 @@
+first,last,final_placement,season,year,total_houseguests,age,age_group,gender,original_race_ethnicity,lgbts,homestate,total_vetos,total_hoh,other_comp_wins,total_nominations,total_wins,total_days_in_game_excluding_sequester,total_days,percent_days,returning,returning_placement
+"Mike ""Boogie""",Malin,1,7,2006,14,36,30-somethings,male,white,non-lgbt,NH,1,3,0,2,4,72,72,1,allstar,8
+Erika,Landin,2,7,2006,14,36,30-somethings,female,white,non-lgbt,IL,2,1,0,6,3,72,72,1,allstar,4
+Janelle,Pierzina,3,7,2006,14,26,20-somethings,female,white,non-lgbt,MN,5,4,0,4,9,67,72,0.931,allstar,3
+Will,Kirby,4,7,2006,14,33,30-somethings,male,white,non-lgbt,FL,0,0,0,2,0,65,72,0.903,allstar,1
+George,Boswell,5,7,2006,14,47,40-somethings,male,white,non-lgbt,IL,1,1,0,4,2,60,72,0.833,allstar,5
+Danielle,Reyes,6,7,2006,14,34,30-somethings,female,black,non-lgbt,CA,1,1,0,3,2,60,72,0.833,allstar,2
+James,Rhine,7,7,2006,14,30,30-somethings,male,white,non-lgbt,FL,1,1,0,3,2,53,72,0.736,allstar,6
+Howie,Gordon,8,7,2006,14,35,30-somethings,male,white,non-lgbt,IL,0,0,0,1,0,47,72,0.653,allstar,5
+Marcellas,Reynolds,9,7,2006,14,36,30-somethings,male,black,gay,IL,0,0,0,1,0,46,72,0.639,allstar,5
+kaysar,Ridha,10,7,2006,14,25,20-somethings,male,middle eastern,non-lgbt,CA,0,1,0,1,1,39,72,0.542,allstar,10
+Diane,Henry,11,7,2006,14,24,20-somethings,female,white,non-lgbt,OH,0,0,0,2,0,32,72,0.444,allstar,3
+Jase,Wirey,12,7,2006,14,30,30-somethings,male,white,non-lgbt,IL,0,1,0,1,1,25,72,0.347,allstar,10
+"Jennifer ""Nakomis""",Dedmon,13,7,2006,14,23,20-somethings,female,white,non-lgbt,TX,0,0,0,1,0,18,72,0.25,allstar,4
+Alison,Irwin,14,7,2006,14,25,20-somethings,female,white,non-lgbt,PA,0,0,0,1,0,11,72,0.153,allstar,2
+Cody,Calafiore,1,22,2020,16,29,20-somethings,male,white,non-lgbt,NJ,4,4,0,0,8,85,85,1,allstar,2
+Enzo,Palumbo,2,22,2020,16,42,40-somethings,male,white,non-lgbt,NJ,1,2,1,1,4,85,85,1,allstar,1
+Nicole,Franzel,3,22,2020,16,28,20-somethings,female,white,non-lgbt,MI,1,1,0,4,2,85,85,1,allstar,1
+Christmas,Abbott,4,22,2020,16,38,30-somethings,female,white,non-lgbt,NC,2,1,2,4,5,79,85,0.929,allstar,3
+"Robert ""Memphis""",Garrett,5,22,2020,16,37,30-somethings,male,white,non-lgbt,CA,1,3,0,1,4,72,85,0.847,allstar,2
+Tyler,Crispen,6,22,2020,16,25,20-somethings,male,white,non-lgbt,SC,2,2,0,2,4,65,85,0.765,allstar,2
+"Daniele ""Donato""",Briones,7,22,2020,16,33,30-somethings,female,white,non-lgbt,CA,0,1,1,1,2,58,85,0.682,allstar,2
+David,Alexander,8,22,2020,16,30,30-somethings,male,black,non-lgbt,GA,0,0,1,4,1,58,85,0.682,allstar,17
+Kevin,Campbell,9,22,2020,16,40,40-somethings,male,black/asian,gay,CA,1,0,0,5,1,58,85,0.682,allstar,3
+Da'Vonne,Rogers,10,22,2020,16,32,30-somethings,female,black,non-lgbt,CA,1,0,0,2,1,51,85,0.6,allstar,11
+Ian,Terry,11,22,2020,16,29,20-somethings,male,white,non-lgbt,LA,0,0,0,1,0,44,85,0.518,allstar,1
+Bayleigh,Dayton,12,22,2020,16,27,20-somethings,female,black,non-lgbt,GA,0,0,0,1,0,37,85,0.435,allstar,11
+Kaysar,Ridha,13,22,2020,16,39,30-somethings,male,middle eastern,non-lgbt,CA,0,0,1,2,1,30,85,0.353,allstar,10
+Janelle,Pierzina,14,22,2020,16,40,40-somethings,female,white,non-lgbt,FL,0,0,0,1,0,23,85,0.271,allstar,3
+Nicole,Anthony,15,22,2020,16,25,20-somethings,female,white,non-lgbt,NY,0,0,0,1,0,16,85,0.188,allstar,3
+Keesha,Smith,16,22,2020,16,42,40-somethings,female,white,non-lgbt,CA,0,0,0,1,0,9,85,0.106,allstar,4
+Jessie,Godderz,9,11,2009,13,23,20-somethings,male,white,non-lgbt,CA,0,2,0,1,2,40,73,0.548,returning,10
+Rachel,Reilly,1,13,2011,14,27,20-somethings,female,white,non-lgbt,NV,2,4,0,5,6,75,75,1,returning,9
+Jordan,Lloyd,4,13,2011,14,24,20-somethings,female,white,non-lgbt,NC,0,1,0,3,1,69,75,0.92,returning,1
+Jeff,Schroeder,7,13,2011,14,33,30-somethings,male,white,non-lgbt,IL,2,1,0,2,3,55,75,0.733,returning,4
+Daniele,Donato,8,13,2011,14,24,20-somethings,female,white,non-lgbt,CA,0,2,0,1,2,55,75,0.733,returning,2
+Brendon,Villegas,9,13,2011,14,31,30-somethings,male,latinx,non-lgbt,CA,3,0,0,2,3,41,75,0.547,returning,6
+Dick,Donato,14,13,2011,14,48,40-somethings,male,white,non-lgbt,CA,0,0,0,0,0,6,75,0.08,returning,1
+Dan,Gheesling,2,14,2012,16,28,20-somethings,male,white,non-lgbt,MI,1,1,0,3,2,75,75,1,returning,1
+Britney,Haynes,8,14,2012,16,24,20-somethings,female,white,non-lgbt,OK,0,0,0,1,0,55,75,0.733,returning,4
+"Mike ""Boogie""",Malin,10,14,2012,16,41,40-somethings,male,white,non-lgbt,CA,0,0,1,1,1,48,75,0.64,returning,1
+Janelle,Pierzina,12,14,2012,16,32,30-somethings,female,white,non-lgbt,MN,0,0,2,1,2,34,75,0.453,returning,3
+Nicole,Franzel,1,18,2016,16,23,20-somethings,female,white,non-lgbt,MI,2,2,0,3,4,99,99,1,returning,7
+James,Huling,3,18,2016,16,32,30-somethings,male,asian,non-lgbt,TX,0,1,0,2,1,99,99,1,returning,7
+Da'Vonne,Rogers,11,18,2016,16,28,20-somethings,female,black,non-lgbt,CA,0,0,0,2,0,51,99,0.515,returning,16
+Frank,Eudy,12,18,2016,16,32,30-somethings,male,white,non-lgbt,NC,0,0,2,1,2,44,99,0.444,returning,7
+Paul,Abrahamian,2,19,2017,17,24,20-somethings,male,armenian,non-lgbt,CA,5,3,0,2,8,92,92,1,returning,2
+Rick,Devens,1,28,2026,17,42,40-somethings,male,white,non-lgbt,GA,2,3,2,4,7,87,87,1,returning,4
+Dee,"""Dee"" Valladares",4,28,2026,17,29,20-somethings,female,latinx,non-lgbt,FL,0,2,1,4,3,80,87,0.92,returning,1
+Angela,Murray ^,8,28,2026,17,52,50+,female,white,non-lgbt,UT,0,0,1,2,1,66,87,0.759,returning,6
+Eddie,McGee,1,1,2000,10,21,20-somethings,male,white,non-lgbt,NY,na,na,0,5,0,88,88,1,no,0
+Josh,Souza,2,1,2000,10,23,20-somethings,male,white,non-lgbt,CA,na,na,0,4,0,88,88,1,no,0
+Curtis,Kin,3,1,2000,10,28,20-somethings,male,asian,non-lgbt,NY,na,na,0,6,0,88,88,1,no,0
+Jamie,Kern,4,1,2000,10,22,20-somethings,female,white,non-lgbt,WA,na,na,0,2,0,85,88,0.966,no,0
+George,Boswell,5,1,2000,10,41,40-somethings,male,white,non-lgbt,IL,na,na,0,2,0,78,88,0.886,no,0
+Cassandra,Waldon,6,1,2000,10,37,30-somethings,female,black,non-lgbt,NY,na,na,0,3,0,71,88,0.807,no,0
+Brittany,Petros,7,1,2000,10,25,20-somethings,female,white,non-lgbt,MN,na,na,0,1,0,57,88,0.648,no,0
+Karen,Fowler,8,1,2000,10,43,40-somethings,female,white,non-lgbt,IN,na,na,0,1,0,43,88,0.489,no,0
+Jean,Jordan,9,1,2000,10,26,20-somethings,female,white,non-lgbt,VA,na,na,0,0,0,29,88,0.33,no,0
+William,Collins,10,1,2000,10,27,20-somethings,male,black,non-lgbt,PA,na,na,0,1,0,16,88,0.182,no,0
+Will,Kirby,1,2,2001,12,28,20-somethings,male,white,non-lgbt,FL,na,0,0,4,0,82,82,1,no,0
+Nicole,Schaffrich,2,2,2001,12,31,30-somethings,female,white,non-lgbt,GA,na,1,0,2,1,82,82,1,no,0
+Monica,Bailey,3,2,2001,12,40,40-somethings,female,black,non-lgbt,NY,na,1,0,2,1,77,82,0.939,no,0
+Hardy,Ames-Hill,4,2,2001,12,31,30-somethings,male,white,non-lgbt,PA,na,3,0,1,3,68,82,0.829,no,0
+Bunky,Miller,5,2,2001,12,36,30-somethings,male,white,gay,NC,na,0,0,1,0,61,82,0.744,no,0
+Krista,Stegall,6,2,2001,12,28,20-somethings,female,white,non-lgbt,LA,na,1,0,2,1,47,82,0.573,no,0
+Kent,Blackwelder,7,2,2001,12,46,40-somethings,male,white,non-lgbt,TN,na,1,0,2,1,40,82,0.488,no,0
+"Mike ""Boogie""",Malin,8,2,2001,12,30,30-somethings,male,white,non-lgbt,CA,na,1,0,1,1,33,82,0.402,no,0
+Shannon,Dragoo,9,2,2001,12,29,20-somethings,female,white,non-lgbt,TX,na,0,0,1,0,26,82,0.317,no,0
+Autumn,Daly,10,2,2001,12,28,20-somethings,female,black,non-lgbt,TX,na,0,0,1,0,19,82,0.232,no,0
+Sheryl,Braxton,11,2,2001,12,43,40-somethings,female,white,non-lgbt,FL,na,0,0,1,0,12,82,0.146,no,0
+Justin,Sebik,12,2,2001,12,26,20-somethings,male,white,non-lgbt,NJ,na,0,0,0,0,10,82,0.122,no,0
+Lisa,Donahue,1,3,2002,12,26,20-somethings,female,white,non-lgbt,CA,1,2,0,2,3,82,82,1,no,0
+Danielle,Reyes,2,3,2002,12,30,30-somethings,female,black,non-lgbt,CA,1,1,0,1,2,82,82,1,no,0
+Jason,Guy,3,3,2002,12,25,20-somethings,male,white,non-lgbt,AL,1,2,0,1,3,78,82,0.951,no,0
+Amy,Crews,4,3,2002,12,23,20-somethings,female,white,non-lgbt,TN,1,1,0,6,2,62,82,0.756,no,0
+Marcellas,Reynolds,5,3,2002,12,34,30-somethings,male,black,gay,IL,1,2,0,3,3,69,82,0.841,no,0
+Roddy,Mancuso,6,3,2002,12,30,30-somethings,male,white,non-lgbt,NJ,0,1,0,3,1,62,82,0.756,no,0
+Gerry,Lancaster,7,3,2002,12,51,50+,male,white,non-lgbt,CA,2,1,0,1,3,55,82,0.671,no,0
+Chiara,Berti,8,3,2002,12,25,20-somethings,female,white,non-lgbt,NY,1,1,0,1,2,48,82,0.585,no,0
+Josh,Feinberg,9,3,2002,12,28,20-somethings,male,white,non-lgbt,NY,0,0,0,2,0,41,82,0.5,no,0
+Eric,Ouellette,10,3,2002,12,27,20-somethings,male,white,non-lgbt,CT,1,0,0,1,1,34,82,0.415,no,0
+Tonya,Paoni,11,3,2002,12,35,30-somethings,female,white,non-lgbt,NV,0,0,0,1,0,20,82,0.244,no,0
+Lori,Olson,12,3,2002,12,37,30-somethings,female,white,non-lgbt,WI,0,0,0,1,0,13,82,0.159,no,0
+Jun,Song,1,4,2003,13,27,20-somethings,female,asian,non-lgbt,NY,1,1,0,3,2,82,82,1,no,0
+Alison,Irwin,2,4,2003,13,22,20-somethings,female,white,non-lgbt,PA,2,2,0,3,4,82,82,1,no,0
+Robert,Roman,3,4,2003,13,33,30-somethings,male,latinx,non-lgbt,CA,2,1,0,3,3,75,82,0.915,no,0
+Erika,Landin,4,4,2003,13,33,30-somethings,female,white,non-lgbt,CA,0,1,0,3,1,68,82,0.829,no,0
+Jee,Choe,5,4,2003,13,23,20-somethings,male,asian,non-lgbt,NY,1,2,0,2,3,61,82,0.744,no,0
+Jack,Owens,6,4,2003,13,58,50+,male,white,non-lgbt,AL,0,0,0,3,0,54,82,0.659,no,0
+Justin,Giovinco,7,4,2003,13,22,20-somethings,male,white,non-lgbt,PA,0,1,0,1,1,47,82,0.573,no,0
+Nathan,Marlow,8,4,2003,13,23,20-somethings,male,white,non-lgbt,OK,1,1,0,1,2,40,82,0.488,no,0
+Dana,Varela,9,4,2003,13,28,20-somethings,female,unknown,non-lgbt,NY,1,1,0,1,2,33,82,0.402,no,0
+David,Lane,10,4,2003,13,21,20-somethings,male,white,non-lgbt,FL,1,0,0,1,1,26,82,0.317,no,0
+Michelle,Maradie,11,4,2003,13,19,teens,female,white,non-lgbt,FL,0,0,0,1,0,19,82,0.232,no,0
+Amanda,Craig,12,4,2003,13,25,20-somethings,female,black,non-lgbt,IL,0,0,0,1,0,12,82,0.146,no,0
+Scott,Weintraub,13,4,2003,13,33,30-somethings,male,white,non-lgbt,IL,0,0,0,0,0,8,82,0.098,no,0
+Drew,Daniel,1,5,2004,14,22,20-somethings,male,white,non-lgbt,OH,1,4,0,1,5,82,82,1,no,0
+"Michael ""Cowboy""",Ellis,2,5,2004,14,23,20-somethings,male,white,non-lgbt,OK,1,0,0,4,1,82,82,1,no,0
+Diane,Henry,3,5,2004,14,22,20-somethings,female,white,non-lgbt,KY,2,1,0,4,3,78,82,0.951,no,0
+"Jennifer ""Nakomis""",Dedmon,4,5,2004,14,21,20-somethings,female,white,non-lgbt,TX,1,3,0,4,4,75,82,0.915,no,0
+Karen,Ganci,5,5,2004,14,30,30-somethings,female,white,non-lgbt,NJ,1,0,0,2,1,70,82,0.854,no,0
+Marvin,Latimer,6,5,2004,14,36,30-somethings,male,black,non-lgbt,SC,0,2,0,4,2,65,82,0.793,no,0
+Adria,Klein,7,5,2004,14,30,30-somethings,female,white,non-lgbt,AL,2,1,0,3,3,63,82,0.768,no,0
+Natalie,Carroll,8,5,2004,14,30,30-somethings,female,white,non-lgbt,AL,0,0,0,1,0,56,82,0.683,no,0
+Will,Wikle,9,5,2004,14,26,20-somethings,male,white,gay,MS,0,0,0,1,0,49,82,0.598,no,0
+Jase,Wirey,10,5,2004,14,28,20-somethings,male,white,non-lgbt,IL,2,1,0,2,3,42,82,0.512,no,0
+Scott,Long,11,5,2004,14,25,20-somethings,male,white,non-lgbt,PA,1,0,0,1,1,35,82,0.427,no,0
+Holly,King,12,5,2004,14,26,20-somethings,female,white,non-lgbt,CA,0,0,0,2,0,28,82,0.341,no,0
+Lori,Valenti,13,5,2004,14,26,20-somethings,female,white,non-lgbt,MA,0,0,0,1,0,21,82,0.256,no,0
+Mike,Lubinski,14,5,2004,14,41,40-somethings,male,white,non-lgbt,MI,0,0,0,1,0,14,82,0.171,no,0
+Maggie,Ausburn,1,6,2005,14,27,20-somethings,female,white,non-lgbt,NV,1,1,0,4,2,80,80,1,no,0
+Ivette,Corredero,2,6,2005,14,25,20-somethings,female,latinx,lesbian,FL,1,2,0,4,3,80,80,1,no,0
+Janelle,Pierzina,3,6,2005,14,25,20-somethings,female,white,non-lgbt,FL,2,2,0,6,4,76,80,0.95,no,0
+April,Lewis,4,6,2005,14,31,30-somethings,female,white,non-lgbt,TX,1,1,0,2,2,73,80,0.913,no,0
+Howie,Gordon,5,6,2005,14,34,30-somethings,male,white,non-lgbt,IL,0,2,0,3,2,68,80,0.85,no,0
+Beau,Beasley,6,6,2005,14,25,20-somethings,male,black,gay,FL,0,1,0,1,1,63,80,0.788,no,0
+James,Rhine,7,6,2005,14,29,20-somethings,male,white,non-lgbt,GA,4,0,0,4,4,61,80,0.763,no,0
+Rachel,Plencner,8,6,2005,14,33,30-somethings,female,white,non-lgbt,CO,2,1,0,2,3,54,80,0.675,no,0
+Jennifer,Vasquez,9,6,2005,14,27,20-somethings,female,latinx,non-lgbt,TX,0,1,0,1,1,49,80,0.613,no,0
+Kaysar,Ridha,10,6,2005,14,25,20-somethings,male,middle eastern,non-lgbt,CA,0,1,0,3,1,40,80,0.5,no,0
+Sarah,Hrejsa,11,6,2005,14,23,20-somethings,female,white,non-lgbt,IL,1,0,0,1,1,40,80,0.5,no,0
+Eric,Littmann,12,6,2005,14,36,30-somethings,male,white,non-lgbt,MA,0,1,0,1,1,26,80,0.325,no,0
+Michael,Donnellan,13,6,2005,14,28,20-somethings,male,white,non-lgbt,CA,0,0,0,1,0,19,80,0.238,no,0
+Ashlea,Evans,14,6,2005,14,22,20-somethings,female,white,non-lgbt,FL,0,0,0,1,0,12,80,0.15,no,0
+Dick,Donato,1,8,2007,14,44,40-somethings,male,white,non-lgbt,CA,1,3,0,3,4,81,81,1,no,0
+Daniele,Donato,2,8,2007,14,20,20-somethings,female,white,non-lgbt,CA,5,2,0,4,7,81,81,1,no,0
+Zach,Swerdzewski,3,8,2007,14,30,30-somethings,male,white,non-lgbt,FL,1,2,0,2,3,76,81,0.938,no,0
+Jameka,Cameron,4,8,2007,14,28,20-somethings,female,black,non-lgbt,MD,1,0,0,4,1,74,81,0.914,no,0
+Eric,Stein,5,8,2007,14,27,20-somethings,male,white,non-lgbt,NY,1,0,0,2,1,69,81,0.852,no,0
+Jessica,Hughbanks,6,8,2007,14,21,20-somethings,female,white,non-lgbt,KS,0,2,0,1,2,69,81,0.852,no,0
+Amber,Siyavus,7,8,2007,14,27,20-somethings,female,white,non-lgbt,NV,0,0,0,3,0,62,81,0.765,no,0
+Jen,Johnson,8,8,2007,14,23,20-somethings,female,white,non-lgbt,CA,2,1,0,4,3,55,81,0.679,no,0
+Dustin,Erikstrup,9,8,2007,14,22,20-somethings,male,white,gay,IL,0,1,0,1,1,48,81,0.593,no,0
+Kail,Harbick,10,8,2007,14,37,30-somethings,female,white,non-lgbt,OR,0,1,0,3,1,41,81,0.506,no,0
+Nick,Starcevic,11,8,2007,14,25,20-somethings,male,white,non-lgbt,MN,0,0,0,1,0,34,81,0.42,no,0
+Mike,Dutz,12,8,2007,14,26,20-somethings,male,white,non-lgbt,WS,0,0,0,1,0,27,81,0.333,no,0
+Joe,Barber,13,8,2007,14,23,20-somethings,male,white,gay,IL,0,0,0,1,0,20,81,0.247,no,0
+Carol,Journey,14,8,2007,14,21,20-somethings,female,latinx,non-lgbt,KS,0,0,0,1,0,13,81,0.16,no,0
+Adam,Jasinski,1,9,2008,16,29,20-somethings,male,white,non-lgbt,FL,1,2,0,3,3,81,81,1,no,0
+Ryan,Quicksall,2,9,2008,16,27,20-somethings,male,white,non-lgbt,OH,2,3,0,3,5,81,81,1,no,0
+Sheila,Kennedy,3,9,2008,16,45,40-somethings,female,white,non-lgbt,CA,0,1,0,5,1,77,81,0.951,no,0
+Sharon,Obermueller,4,9,2008,16,23,20-somethings,female,white,non-lgbt,KS,1,1,0,6,2,71,81,0.877,no,0
+Natalie,Cunial,5,9,2008,16,28,20-somethings,female,white,non-lgbt,OR,2,1,0,3,3,70,81,0.864,no,0
+James,Zinkand,6,9,2008,16,21,20-somethings,male,white,bisexual,FL,3,2,0,4,5,63,81,0.778,no,0
+Joshua,Welch,7,9,2008,16,25,20-somethings,male,white,gay,TX,1,1,0,1,2,56,81,0.691,no,0
+Chelsia,Hart,8,9,2008,16,21,20-somethings,female,white,non-lgbt,IA,1,1,0,2,2,49,81,0.605,no,0
+Matty,McDonald,9,9,2008,16,23,20-somethings,male,white,non-lgbt,MA,2,0,0,3,2,42,81,0.519,no,0
+Allison,Nichols,10,9,2008,16,28,20-somethings,female,white,non-lgbt,MA,0,0,0,2,0,28,81,0.346,no,0
+Alex,Coladonato,11,9,2008,16,24,20-somethings,male,white,non-lgbt,NY,0,1,0,1,1,21,81,0.259,no,0
+Amanda,Hensen,12,9,2008,16,23,20-somethings,female,white,non-lgbt,MN,0,1,0,1,1,21,81,0.259,no,0
+Jen,DiTurno,13,9,2008,16,26,20-somethings,female,white,non-lgbt,OH,0,0,0,1,0,14,81,0.173,no,0
+Parker,Somerville,14,9,2008,16,26,20-somethings,male,black,non-lgbt,CA,0,0,0,1,0,14,81,0.173,no,0
+Neil,Garcia,15,9,2008,16,29,20-somethings,male,latinx,gay,CA,0,0,0,0,0,7,81,0.086,no,0
+Jacob,Heald,16,9,2008,16,23,20-somethings,male,white,non-lgbt,GA,0,0,0,0,0,3,81,0.037,no,0
+Dan,Gheesling,1,10,2008,13,24,20-somethings,male,white,non-lgbt,MI,2,3,0,1,5,71,71,1,no,0
+"Robert ""Memphis""",Garrett,2,10,2008,13,25,20-somethings,male,white,non-lgbt,CA,3,0,0,4,3,71,71,1,no,0
+Jerry,MacDonald,3,10,2008,13,75,50+,male,white,non-lgbt,TX,2,2,0,5,4,66,71,0.93,no,0
+Keesha,Smith,4,10,2008,13,29,20-somethings,female,white,non-lgbt,CA,1,2,0,3,3,64,71,0.901,no,0
+Renny,Martyn,5,10,2008,13,53,50+,female,white,non-lgbt,LA,0,1,0,2,1,59,71,0.831,no,0
+"Bryan ""Ollie""",Ollie,6,10,2008,13,27,20-somethings,male,black,non-lgbt,MN,0,0,0,1,0,52,71,0.732,no,0
+Michelle,Costa,7,10,2008,13,28,20-somethings,female,portuguese,non-lgbt,RI,1,1,0,1,2,52,71,0.732,no,0
+April,Dowling,8,10,2008,13,30,30-somethings,female,white,non-lgbt,AZ,0,1,0,1,1,45,71,0.634,no,0
+Libra,Thompson,9,10,2008,13,31,30-somethings,female,black,non-lgbt,TX,0,0,0,1,0,38,71,0.535,no,0
+Jessie,Godderz,10,10,2008,13,22,20-somethings,male,white,non-lgbt,CA,1,1,0,3,2,31,71,0.437,no,0
+Angie,Swindell,11,10,2008,13,29,20-somethings,female,asian,non-lgbt,FL,0,0,0,1,0,24,71,0.338,no,0
+Steven,Daigle,12,10,2008,13,35,30-somethings,male,white,gay,TX,0,0,0,1,0,16,71,0.225,no,0
+Brian,Hart,13,10,2008,13,27,20-somethings,male,white,non-lgbt,CA,0,0,0,1,0,9,71,0.127,no,0
+Jordan,Lloyd,1,11,2009,13,22,20-somethings,female,white,non-lgbt,NC,1,2,0,3,3,73,73,1,no,0
+Natalie,Martinez,2,11,2009,13,24,20-somethings,female,latinx,non-lgbt,AZ,0,1,0,5,1,73,73,1,no,0
+Kevin,Campbell,3,11,2009,13,29,20-somethings,male,black/asian,gay,CA,2,1,0,3,3,73,73,1,no,0
+Michele,Noonan,4,11,2009,13,27,20-somethings,female,white,bisexual,CA,3,1,0,3,4,66,73,0.904,no,0
+Jeff,Schroeder,5,11,2009,13,31,30-somethings,male,white,non-lgbt,IL,3,1,0,2,4,61,73,0.836,no,0
+Russell,Kairouz,6,11,2009,13,24,20-somethings,male,middle eastern,non-lgbt,CA,1,1,0,2,2,54,73,0.74,no,0
+Lydia,Tavera,7,11,2009,13,24,20-somethings,female,latinx,bisexual,CA,0,0,0,4,0,47,73,0.644,no,0
+Chima,Simone,8,11,2009,13,32,30-somethings,female,black,non-lgbt,CA,0,1,0,2,1,42,73,0.575,no,0
+Ronnie,Talbott,10,11,2009,13,30,30-somethings,male,white,non-lgbt,OH,0,1,0,1,1,33,73,0.452,no,0
+Casey,Turner,11,11,2009,13,41,40-somethings,male,white,non-lgbt,FL,0,0,0,1,0,26,73,0.356,no,0
+Laura,Crosby,12,11,2009,13,21,20-somethings,female,white,non-lgbt,GA,0,0,0,1,0,19,73,0.26,no,0
+Braden,Bacha,13,11,2009,13,28,20-somethings,male,white,non-lgbt,CA,0,0,0,1,0,12,73,0.164,no,0
+Hayden,Moss,1,12,2010,13,24,20-somethings,male,white,non-lgbt,AZ,1,4,0,0,5,75,75,1,no,0
+Lane,Elenburg,2,12,2010,13,24,20-somethings,male,white,non-lgbt,TX,0,1,0,0,1,75,75,1,no,0
+Enzo,Palumbo,3,12,2010,13,32,30-somethings,male,white,non-lgbt,NJ,1,0,0,0,1,75,75,1,no,0
+Britney,Haynes,4,12,2010,13,22,20-somethings,female,white,non-lgbt,AK,3,1,0,0,4,67,75,0.893,no,0
+Ragan,Fox,5,12,2010,13,34,30-somethings,male,white,gay,CA,2,0,0,0,2,62,75,0.827,no,0
+Brendon,Villegas,6,12,2010,13,30,30-somethings,male,latinx,non-lgbt,CA,3,1,0,0,4,55,75,0.733,no,0
+Matt,Hoffman,7,12,2010,13,32,30-somethings,male,white,non-lgbt,IL,1,2,0,0,3,55,75,0.733,no,0
+Kathy,Hillis,8,12,2010,13,40,40-somethings,female,white,non-lgbt,AR,0,0,0,0,0,48,75,0.64,no,0
+Rachel,Reilly,9,12,2010,13,26,20-somethings,female,white,non-lgbt,NV,0,2,0,0,2,41,75,0.547,no,0
+Kristen,Bitting,10,12,2010,13,24,20-somethings,female,white,non-lgbt,PA,0,0,0,0,0,34,75,0.453,no,0
+Andrew,Gordon,11,12,2010,13,39,30-somethings,male,white,non-lgbt,FL,0,0,0,0,0,27,75,0.36,no,0
+Monet,Stunson,12,12,2010,13,24,20-somethings,female,black,non-lgbt,IL,0,0,0,0,0,20,75,0.267,no,0
+Annie,Whittington,13,12,2010,13,27,20-somethings,female,white,bisexual,FL,0,0,0,0,0,13,75,0.173,no,0
+Porsche,Briggs,2,13,2011,14,23,20-somethings,female,white,non-lgbt,FL,2,1,0,5,3,75,75,1,no,0
+Adam,Poch,3,13,2011,14,39,30-somethings,male,white,non-lgbt,NJ,2,1,0,5,3,75,75,1,no,0
+Kalia,Booker,5,13,2011,14,30,30-somethings,female,black,non-lgbt,CA,0,2,0,2,2,67,75,0.893,no,0
+Shelly,Moore,6,13,2011,14,41,40-somethings,male,white,non-lgbt,LA,0,0,0,3,0,62,75,0.827,no,0
+Lawon,Exum,10,13,2011,14,39,30-somethings,male,black,gay,CA,0,0,0,1,0,41,75,0.547,no,0
+Dominic,Briones,11,13,2011,14,25,20-somethings,male,asian,non-lgbt,CA,1,0,0,2,1,27,75,0.36,no,0
+Cassi,Colvin,12,13,2011,14,26,20-somethings,female,white,non-lgbt,TN,0,0,0,1,0,20,75,0.267,no,0
+Keith,Henderson,13,13,2011,14,32,30-somethings,male,black,non-lgbt,IL,0,0,0,1,0,13,75,0.173,no,0
+Ian,Terry,1,14,2012,16,21,20-somethings,male,white,non-lgbt,LA,2,4,0,2,6,75,75,1,no,0
+Danielle,Murphree,3,14,2012,16,23,20-somethings,female,white,non-lgbt,AL,2,2,0,6,4,75,75,1,no,0
+Shane,Meaney,4,14,2012,16,28,20-somethings,male,white,non-lgbt,VT,4,2,0,3,6,69,75,0.92,no,0
+"Jenn ""JennCity""",Arroyo,5,14,2012,16,37,30-somethings,female,latinx,lesbian,NY,1,0,0,4,1,67,75,0.893,no,0
+Joe,Arvin,6,14,2012,16,41,40-somethings,male,white,non-lgbt,IN,0,0,0,5,0,62,75,0.827,no,0
+Frank,Eudy,7,14,2012,16,28,20-somethings,male,white,non-lgbt,FL,3,3,0,5,6,62,75,0.827,no,0
+Ashley,Iocco,9,14,2012,16,26,20-somethings,female,white,non-lgbt,CA,0,0,0,2,0,48,75,0.64,no,0
+Wil,Heuser,11,14,2012,16,24,20-somethings,male,white,gay,KY,0,0,0,2,0,41,75,0.547,no,0
+"Josephine ""JoJo""",Spatafora,13,14,2012,16,26,20-somethings,female,white,bisexual,NY,0,0,0,1,0,20,75,0.267,no,0
+Willie,Hantz,14,14,2012,16,34,30-somethings,male,white,non-lgbt,TX,0,1,0,0,1,14,75,0.187,no,0
+Kara,Monaco,15,14,2012,16,29,20-somethings,female,white,non-lgbt,CA,0,0,0,2,0,13,75,0.173,no,0
+Jodi,Rollins,16,14,2012,16,42,40-somethings,female,black,non-lgbt,CA,0,0,0,1,0,1,75,0.013,no,0
+Andy,Herren,1,15,2013,16,26,20-somethings,male,white,gay,IL,1,3,0,1,4,90,90,1,no,0
+GinaMarie,Zimmerman,2,15,2013,16,32,30-somethings,female,white,non-lgbt,NY,0,2,0,4,2,90,90,1,no,0
+Spencer,Clawson,3,15,2013,16,31,30-somethings,male,white,non-lgbt,AK,1,1,0,9,2,90,90,1,no,0
+McCrae,Olson,4,15,2013,16,23,20-somethings,male,white,non-lgbt,MN,3,2,0,4,5,84,90,0.933,no,0
+Judd,Daugherty,5,15,2013,16,26,20-somethings,male,white,non-lgbt,TN,1,1,0,3,2,68,90,0.756,no,0
+Elissa,Slater,6,15,2013,16,27,20-somethings,female,white,non-lgbt,NC,2,1,0,5,3,77,90,0.856,no,0
+Amanda,Zuckerman,7,15,2013,16,28,20-somethings,female,white,non-lgbt,FL,1,0,0,3,1,77,90,0.856,no,0
+Aaryn,Gries,8,15,2013,16,22,20-somethings,female,white,non-lgbt,TX,1,4,0,3,5,70,90,0.778,no,0
+Helen,Kim,9,15,2013,16,37,30-somethings,female,asian,non-lgbt,IL,0,1,0,2,1,63,90,0.7,no,0
+Jessie,Kowalski,10,15,2013,16,25,20-somethings,female,white,non-lgbt,TX,1,0,0,4,1,56,90,0.622,no,0
+Candice,Stewart,11,15,2013,16,29,20-somethings,female,black,non-lgbt,TX,0,0,0,3,0,49,90,0.544,no,0
+Howard,Overby,12,15,2013,16,29,20-somethings,male,black,non-lgbt,MS,0,0,0,1,0,42,90,0.467,no,0
+Kaitlin,Barnaby,13,15,2013,16,23,20-somethings,female,white,non-lgbt,MN,1,0,0,2,1,35,90,0.389,no,0
+Jeremy,McGuire,14,15,2013,16,23,20-somethings,male,white,non-lgbt,TX,1,0,0,2,1,28,90,0.311,no,0
+Nick,Uhas,15,15,2013,16,28,20-somethings,male,white,non-lgbt,NY,0,0,0,1,0,21,90,0.233,no,0
+David,Griton,16,15,2013,16,25,20-somethings,male,white,non-lgbt,CA,0,0,0,1,0,13,90,0.144,no,0
+Derrick,Lavasseur,1,16,2014,16,30,30-somethings,male,white,non-lgbt,RI,0,4,0,1,4,97,97,1,no,0
+Cody,Calafiore,2,16,2014,16,23,20-somethings,male,white,non-lgbt,NJ,3,3,0,2,6,97,97,1,no,0
+Victoria,Rafaeli,3,16,2014,16,22,20-somethings,female,middle eastern,non-lgbt,FL,1,0,2,8,3,97,97,1,no,0
+Caleb,Reynolds,4,16,2014,16,26,20-somethings,male,white,non-lgbt,KY,0,4,2,3,6,90,97,0.928,no,0
+Frankie,Grande,5,16,2014,16,31,30-somethings,male,white,gay,NY,3,5,1,1,9,88,97,0.907,no,0
+Christine,Brecht,6,16,2014,16,23,20-somethings,female,white,non-lgbt,AZ,2,1,2,2,5,77,97,0.794,no,0
+Nicole,Franzel,7,16,2014,16,21,20-somethings,female,white,non-lgbt,MI,0,3,2,4,5,70,97,0.722,no,0
+Donny,Thompson,8,16,2014,16,42,40-somethings,male,white,non-lgbt,NC,3,1,2,5,6,70,97,0.722,no,0
+Zach,Rance,9,16,2014,16,23,20-somethings,male,white,non-lgbt,FL,1,1,0,4,2,63,97,0.649,no,0
+Hayden,Voss,10,16,2014,16,21,20-somethings,male,white,non-lgbt,CA,1,0,1,1,2,49,97,0.505,no,0
+Jocasta,Odom,11,16,2014,16,33,30-somethings,female,black,bisexual,GA,0,0,1,3,1,49,97,0.505,no,0
+Amber,Borzotra,12,16,2014,16,26,20-somethings,female,black,non-lgbt,TN,0,1,2,1,3,42,97,0.433,no,0
+Brittany,Martinez,13,16,2014,16,29,20-somethings,female,white,non-lgbt,CA,0,0,1,2,1,35,97,0.361,no,0
+Devin,Shepherd,14,16,2014,16,26,20-somethings,male,black,non-lgbt,TX,1,1,0,1,2,28,97,0.289,no,0
+"Paola ""Pow Pow""",Shea,15,16,2014,16,27,20-somethings,female,asian,non-lgbt,NY,0,0,0,2,0,21,97,0.216,no,0
+Joey,Van Pelt,16,16,2014,16,27,20-somethings,female,unknown,non-lgbt,WA,0,0,0,1,0,14,97,0.144,no,0
+Steven,Moses,1,17,2015,17,22,20-somethings,male,white,non-lgbt,NY,2,4,1,4,7,98,98,1,no,0
+Liz,Nolan,2,17,2015,17,23,20-somethings,female,white,non-lgbt,FL,1,3,1,3,5,98,98,1,no,0
+Vanessa,Rousso,3,17,2015,17,32,30-somethings,female,white,lesbian,NV,3,4,0,3,7,98,98,1,no,0
+"John ""Johnny Mac""",McGuire,4,17,2015,17,27,20-somethings,male,white,non-lgbt,PA,4,0,1,8,5,71,98,0.724,no,0
+Austin,Matelson,5,17,2015,17,30,30-somethings,male,white,non-lgbt,CA,1,2,0,2,3,89,98,0.908,no,0
+Julia,Nolan,6,17,2015,17,23,20-somethings,female,white,non-lgbt,FL,1,0,0,2,1,85,98,0.867,no,0
+James,Huling,7,17,2015,17,31,30-somethings,male,asian,non-lgbt,TX,2,2,2,3,6,78,98,0.796,no,0
+Meg,Maley,8,17,2015,17,25,20-somethings,female,white,non-lgbt,NY,0,0,1,3,1,78,98,0.796,no,0
+Becky,Burgess,9,17,2015,17,26,20-somethings,female,white,non-lgbt,CO,0,2,1,2,3,64,98,0.653,no,0
+Jackie,Ibarra,10,17,2015,17,27,20-somethings,female,latinx,non-lgbt,NV,0,1,1,2,2,57,98,0.582,no,0
+Shelli,Poole,11,17,2015,17,33,30-somethings,female,white,non-lgbt,GA,0,2,0,2,2,57,98,0.582,no,0
+Clay,Honeycutt,12,17,2015,17,23,20-somethings,male,white,non-lgbt,TX,0,0,0,2,0,50,98,0.51,no,0
+Jason,Roy,13,17,2015,17,25,20-somethings,male,white,gay,MA,0,1,2,2,3,43,98,0.439,no,0
+Audrey,Middleton,14,17,2015,17,25,20-somethings,female,white,transgender,GA,0,0,0,1,0,36,98,0.367,no,0
+Jeff,Weldon,15,17,2015,17,26,20-somethings,male,white,non-lgbt,FL,0,0,0,1,0,29,98,0.296,no,0
+Da'Vonne,Rogers,16,17,2015,17,27,20-somethings,female,black,non-lgbt,CA,0,0,0,1,0,22,98,0.224,no,0
+Jace,Agolli,17,17,2015,17,23,20-somethings,male,white,non-lgbt,CA,0,0,0,1,0,15,98,0.153,no,0
+Paul,Abrahamian,2,18,2016,16,23,20-somethings,male,armenian,non-lgbt,CA,3,3,0,6,6,99,99,1,no,0
+Corey,Brooks,4,18,2016,16,25,20-somethings,male,white,non-lgbt,TX,3,2,0,5,5,92,99,0.929,no,0
+Victor,Arroyo,5,18,2016,16,25,20-somethings,male,latinx,non-lgbt,LA,1,3,1,3,5,76,99,0.768,no,0
+Natalie,Negrotti,6,18,2016,16,26,20-somethings,female,latinx,non-lgbt,NJ,0,0,0,2,0,86,99,0.869,no,0
+Michelle,Meyer,7,18,2016,16,23,20-somethings,female,white,non-lgbt,MI,1,1,0,3,2,79,99,0.798,no,0
+Paulie,Calafiore,8,18,2016,16,27,20-somethings,male,white,non-lgbt,NJ,3,2,0,3,5,65,99,0.657,no,0
+Bridgette,Dunning,9,18,2016,16,24,20-somethings,female,asian,non-lgbt,CA,1,1,0,4,2,58,99,0.586,no,0
+Zakiya,Everette,10,18,2016,16,24,20-somethings,female,black,non-lgbt,NC,0,0,0,1,0,58,99,0.586,no,0
+Tiffany,Rousso,13,18,2016,16,32,30-somethings,female,white,lesbian,FL,0,0,1,4,1,37,99,0.374,no,0
+Bronte,D'Acquisto,14,18,2016,16,26,20-somethings,female,white,non-lgbt,CO,0,0,0,2,0,30,99,0.303,no,0
+Jozea,Flores,15,18,2016,16,25,20-somethings,male,latinx,gay,CA,0,0,0,1,0,16,99,0.162,no,0
+Glenn,Garcia,16,18,2016,16,50,50+,male,latinx,non-lgbt,NY,0,0,0,1,0,2,99,0.02,no,0
+Josh,Martinez,1,19,2017,17,23,20-somethings,male,latinx,non-lgbt,FL,1,3,0,3,4,92,92,1,no,0
+Christmas,Abbott,3,19,2017,17,33,30-somethings,female,white,non-lgbt,NC,0,2,0,3,2,92,92,1,no,0
+Kevin,Schlehuber,4,19,2017,17,56,50+,male,white,non-lgbt,MA,0,0,1,4,1,86,92,0.935,no,0
+Alex,Ow,5,19,2017,17,28,20-somethings,female,asian,non-lgbt,CA,1,3,0,4,4,84,92,0.913,no,0
+Raven,Walton,6,19,2017,17,23,20-somethings,female,white,non-lgbt,AR,0,0,0,3,0,79,92,0.859,no,0
+Jason,Dent,7,19,2017,17,38,30-somethings,male,white,non-lgbt,IA,3,2,0,4,5,79,92,0.859,no,0
+Matt,Clines,8,19,2017,17,33,30-somethings,male,white,non-lgbt,VA,1,0,0,4,1,72,92,0.783,no,0
+Mark,Jansen,9,19,2017,17,26,20-somethings,male,white,non-lgbt,NY,2,0,3,3,5,65,92,0.707,no,0
+Elena,Davies,10,19,2017,17,26,20-somethings,female,white,non-lgbt,TX,0,0,0,3,0,58,92,0.63,no,0
+Cody,Nickson,11,19,2017,17,32,30-somethings,male,white,non-lgbt,TX,0,1,1,3,2,51,92,0.554,no,0
+Jessica,Graf,12,19,2017,17,26,20-somethings,female,latinx,non-lgbt,CA,1,1,0,3,2,51,92,0.554,no,0
+Ramses,Soto,13,19,2017,17,21,20-somethings,male,latinx,gay,MI,0,0,0,2,0,37,92,0.402,no,0
+Dominque,Cooper,14,19,2017,17,31,30-somethings,female,black,non-lgbt,VA,0,0,0,1,0,30,92,0.326,no,0
+Jillian,Parker,15,19,2017,17,24,20-somethings,female,white,non-lgbt,NV,0,0,0,2,0,16,92,0.174,no,0
+Megan,Lowder,16,19,2017,17,28,20-somethings,female,white,non-lgbt,AZ,0,0,0,1,0,8,92,0.087,no,0
+Cameron,Heard,17,19,2017,17,24,20-somethings,male,white,non-lgbt,IL,0,0,0,1,0,1,92,0.011,no,0
+Kaycee,Clark,1,20,2018,16,30,30-somethings,female,asian,lesbian,AZ,5,2,0,2,7,99,99,1,no,0
+Tyler,Crispen,2,20,2018,16,23,20-somethings,male,white,non-lgbt,SC,3,3,0,3,6,99,99,1,no,0
+JC,Mounduix,3,20,2018,16,28,20-somethings,male,hispanic,gay,CA,0,1,0,3,1,99,99,1,no,0
+Angela,Rummans,4,20,2018,16,26,20-somethings,female,white,non-lgbt,CA,2,3,0,2,5,93,99,0.939,no,0
+"Samantha ""Sam""",Bledsoe,5,20,2018,16,27,20-somethings,female,white,non-lgbt,VA,0,1,0,4,1,91,99,0.919,no,0
+Brett,Robinson,6,20,2018,16,25,20-somethings,male,white,non-lgbt,MA,1,0,0,4,1,86,99,0.869,no,0
+Haleigh,Broucher,7,20,2018,16,21,20-somethings,female,white,non-lgbt,TX,0,1,0,4,1,86,99,0.869,no,0
+Scottie,Salton,8,20,2018,16,26,20-somethings,male,white,non-lgbt,IL,1,1,0,4,2,58,99,0.586,no,0
+Faysal,Shafaat,9,20,2018,16,26,20-somethings,male,middle eastern,non-lgbt,FL,2,1,0,1,3,72,99,0.727,no,0
+"Angie ""Rockstar""",Lantry,10,20,2018,16,34,30-somethings,female,white,non-lgbt,MD,0,0,0,3,0,58,99,0.586,no,0
+Bayleigh,Dayton,11,20,2018,16,25,20-somethings,female,black,non-lgbt,GA,0,1,0,1,1,51,99,0.515,no,0
+Rachel,Swindler,12,20,2018,16,29,20-somethings,female,white,unknown,NV,0,0,0,1,0,44,99,0.444,no,0
+Kaitlyn,Herman,13,20,2018,16,24,20-somethings,female,white,non-lgbt,CA,0,1,0,1,1,37,99,0.374,no,0
+Winston,Hines,14,20,2018,16,28,20-somethings,male,white,non-lgbt,KY,0,0,0,2,0,30,99,0.303,no,0
+"Chris ""Swaggy C""",WIlliams,15,20,2018,16,23,20-somethings,male,black,non-lgbt,CT,0,0,0,1,0,23,99,0.232,no,0
+Steve,Arienta,16,20,2018,16,40,40-somethings,male,pacific islander,non-lgbt,NJ,0,0,0,1,0,16,99,0.162,no,0
+Jackson,Michie,1,21,2019,16,24,20-somethings,male,white,non-lgbt,CA,4,4,2,3,10,99,99,1,no,0
+Holly,Allen,2,21,2019,16,31,30-somethings,female,white,non-lgbt,CA,0,2,0,3,2,99,99,1,no,0
+Nicole,Anthony,3,21,2019,16,24,20-somethings,female,white,non-lgbt,NY,1,2,0,1,3,99,99,1,no,0
+Cliff,Hogg,4,21,2019,16,53,50+,male,white,non-lgbt,TX,1,1,0,5,2,93,99,0.939,no,0
+Tommy,Bracco,5,21,2019,16,28,20-somethings,male,white,gay,NY,2,1,0,2,3,86,99,0.869,no,0
+Christie,Murphy,6,21,2019,16,28,20-somethings,female,white,bisexual,NJ,0,1,1,5,2,79,99,0.798,no,0
+"Jessica ""Jess""",Milagros,7,21,2019,16,37,30-somethings,female,latinx,non-lgbt,IL,1,1,0,2,2,79,99,0.798,no,0
+Nick,Maccarone,8,21,2019,16,27,20-somethings,male,white,non-lgbt,NJ,1,1,0,2,2,72,99,0.727,no,0
+Analyse,Talvera,9,21,2019,16,22,20-somethings,female,unknown,non-lgbt,CA,0,0,0,1,0,65,99,0.657,no,0
+"Kathryn ""Kat""",Dunn,10,21,2019,16,29,20-somethings,female,white,non-lgbt,TX,1,0,0,3,1,58,99,0.586,no,0
+Jack,Mathews,11,21,2019,16,28,20-somethings,male,unknown,non-lgbt,FL,0,1,1,2,2,51,99,0.515,no,0
+Sam,Smith,12,21,2019,16,31,30-somethings,male,white,non-lgbt,PA,2,0,0,1,2,44,99,0.444,no,0
+"Isabella ""Bella""",Wang,13,21,2019,16,22,20-somethings,female,asian,non-lgbt,CA,0,0,0,1,0,37,99,0.374,no,0
+Kemi,Fakunle,14,21,2019,16,25,20-somethings,female,black,non-lgbt,NY,0,0,0,1,0,23,99,0.232,no,0
+Ovi,Kabir,15,21,2019,16,22,20-somethings,male,asian,non-lgbt,TN,0,0,1,1,1,15,99,0.152,no,0
+David,Alexander,16,21,2019,16,29,20-somethings,male,black,non-lgbt,GA,0,0,0,0,0,1,99,0.01,no,0
+Xavier,Prather,1,23,2021,16,27,20-somethings,male,black,non-lgbt,MI,3,3,0,5,6,85,85,1,no,0
+Derek,Frazier,2,23,2021,16,29,20-somethings,male,black,gay,PA,0,0,0,4,0,85,85,1,no,0
+Azah,Awasum,3,23,2021,16,30,30-somethings,female,black,non-lgbt,MD,0,1,0,1,1,85,85,1,no,0
+Kyland,Young,4,23,2021,16,29,20-somethings,male,latinx,pansexual,CA,3,3,1,4,7,79,85,0.929,no,0
+Hannah,Chaddha,5,23,2021,16,21,20-somethings,female,black,non-lgbt,IL,1,1,0,3,2,72,85,0.847,no,0
+Tiffany,Mitchell,6,23,2021,16,40,40-somethings,female,black,non-lgbt,MI,0,2,1,1,3,72,85,0.847,no,0
+Alyssa,Lopez,7,23,2021,16,24,20-somethings,female,latinx,non-lgbt,FL,2,0,1,3,3,65,85,0.765,no,0
+Claire,Rehfuss,8,23,2021,16,25,20-somethings,female,white,bisexual,OH,0,1,2,2,3,65,85,0.765,no,0
+"Sarah ""Sarah Beth""",Steagall,9,23,2021,16,27,20-somethings,female,white,bisexual,SC,0,1,1,2,2,58,85,0.682,no,0
+Derek,Xiao,10,23,2021,16,24,20-somethings,male,asian,non-lgbt,MD,2,1,0,1,3,51,85,0.6,no,0
+Britini,D'Angelo,11,23,2021,16,24,20-somethings,female,white,non-lgbt,NY,1,0,0,4,1,44,85,0.518,no,0
+Christian,Birkenberger,12,23,2021,16,23,20-somethings,male,white,non-lgbt,CT,2,1,1,1,4,37,85,0.435,no,0
+Whitney,Williams,13,23,2021,16,30,30-somethings,female,white,non-lgbt,OR,0,0,0,1,0,30,85,0.353,no,0
+Brent,Champagne,14,23,2021,16,28,20-somethings,male,white,non-lgbt,RI,0,0,0,1,0,23,85,0.271,no,0
+"Brandon ""Frenchie""",French,15,23,2021,16,34,30-somethings,male,white,non-lgbt,TN,0,1,0,1,1,16,85,0.188,no,0
+Travis,Long,16,23,2021,16,22,20-somethings,male,white,non-lgbt,TX,0,0,0,1,0,9,85,0.106,no,0
+Taylor,Hale,1,24,2022,16,27,20-somethings,female,black,non-lgbt,MI,0,2,0,6,2,82,82,1,no,0
+Monte,Taylor,2,24,2022,16,27,20-somethings,male,black,non-lgbt,DE,2,3,0,2,5,82,82,1,no,0
+Matthew,Turner,3,24,2022,16,23,20-somethings,male,white,bisexual,MA,0,3,0,3,3,82,82,1,no,0
+Brittany,Hoopes,4,24,2022,16,32,30-somethings,female,white,non-lgbt,TX,4,0,0,5,4,79,82,0.963,no,0
+Alyssa,Snider,5,24,2022,16,24,20-somethings,female,white,non-lgbt,FL,0,0,0,2,0,72,82,0.878,no,0
+Michael,Bruner,6,24,2022,16,28,20-somethings,male,white,gay,MN,6,3,0,3,9,65,82,0.793,no,0
+Terrance,Higgins,7,24,2022,16,47,40-somethings,male,black,non-lgbt,IL,1,1,,5,2,65,82,0.793,no,0
+Kyle,Capener,8,24,2022,16,29,20-somethings,male,white,non-lgbt,UT,2,0,0,3,2,58,82,0.707,no,0
+Joseph,Abdin,9,24,2022,16,24,20-somethings,male,middle eastern,non-lgbt,FL,0,0,0,2,0,51,82,0.622,no,0
+Jasmine,Davis,10,24,2022,16,29,20-somethings,female,black,non-lgbt,GA,0,1,0,1,1,51,82,0.622,no,0
+Indiana,"""Indy"" Santos",11,24,2022,16,31,30-somethings,female,latinx,non-lgbt,CA,0,0,0,2,0,44,82,0.537,no,0
+Daniel,Durston,12,24,2022,16,35,30-somethings,male,white,bisexual,NV,1,1,0,1,2,37,82,0.451,no,0
+Nicole,Layog,13,24,2022,16,41,40-somethings,female,asian/latinx,lesbian,FL,0,0,0,1,0,30,82,0.366,no,0
+Ameerah,Jones,14,24,2022,16,31,30-somethings,female,black,non-lgbt,MD,0,0,0,1,0,23,82,0.28,no,0
+Joe,"""Pooch"" Pucciarelli",15,24,2022,16,24,20-somethings,male,white,non-lgbt,FL,0,0,0,1,0,16,82,0.195,no,0
+Paloma,Aguilar,16,24,2022,16,22,20-somethings,female,white,non-lgbt,CA,0,0,0,1,0,8,82,0.098,no,0
+Jagateshwar,"""Jag"" Bains",1,25,2023,17,25,20-somethings,male,asian,non-lgbt,WA,7,3,0,3,10,100,100,1,no,0
+Matthew,"""Matt"" Klotz",2,25,2023,17,27,20-somethings,male,white,non-lgbt,LA,2,1,0,2,3,100,100,1,no,0
+Bowie,Jane Ball,3,25,2023,17,45,40-somethings,female,white,non-lgbt,Australia,0,3,0,1,3,100,100,1,no,0
+Felicia,Cannon,4,25,2023,17,63,50+,female,black,non-lgbt,GA,0,1,0,8,1,96,100,0.96,no,0
+Cirie,Fields,5,25,2023,17,53,50+,female,black,non-lgbt,SC,0,0,0,2,0,93,100,0.93,no,0
+America,Lopez,6,25,2023,17,27,20-somethings,female,white,non-lgbt,TX,0,0,0,4,0,86,100,0.86,no,0
+Blue,Kim,7,25,2023,17,25,20-somethings,female,asian,non-lgbt,NY,1,0,0,4,1,86,100,0.86,no,0
+Cory,Wurtenberger,8,25,2023,17,21,20-somethings,male,white,non-lgbt,FL,0,1,0,2,1,79,100,0.79,no,0
+Cameron,Hardin,9,25,2023,17,34,30-somethings,male,white,non-lgbt,GA,2,3,0,5,5,51,100,0.51,no,0
+Mecole,Hayes,10,25,2023,17,30,30-somethings,female,black,non-lgbt,MD,0,0,0,1,0,65,100,0.65,no,0
+Jared,Fields,11,25,2023,17,25,20-somethings,male,black,non-lgbt,CT,1,2,0,1,3,51,100,0.51,no,0
+Isabel,"""Izzy"" Gleicher",12,25,2023,17,32,30-somethings,female,white,non-lgbt,NY,0,0,0,1,0,44,100,0.44,no,0
+Michael,"""Red"" Utley",13,25,2023,17,37,30-somethings,male,white,non-lgbt,TN,1,0,0,1,1,37,100,0.37,no,0
+Hisam,Goueli,14,25,2023,17,45,40-somethings,male,white,gay,WA,2,1,0,1,3,23,100,0.23,no,0
+Reilly,Smedley,15,25,2023,17,24,20-somethings,female,white,non-lgbt,TN,0,1,0,1,1,16,100,0.16,no,0
+Kirsten,Elwin,16,25,2023,17,25,20-somethings,female,black,non-lgbt,TX,0,0,0,1,0,9,100,0.09,no,0
+Luke,Valentine,17,25,2023,17,30,30-somethings,male,white,non-lgbt,FL,0,0,0,0,0,8,100,0.08,no,0
+Chelsie,Baham,1,26,2024,16,27,20-somethings,female,black,non-lgbt,CA,0,4,1,2,5,90,90,1,no,0
+Makensy,Manbeck,2,26,2024,16,22,20-somethings,female,white,non-lgbt,TX,4,3,3,4,10,90,90,1,no,0
+Cameron,"""Cam"" Sullivan-Brown",3,26,2024,16,25,20-somethings,male,black,non-lgbt,MD,1,0,0,4,1,90,90,1,no,0
+Rubina,Bernabe,4,26,2024,16,35,30-somethings,female,asian,non-lgbt,CA,0,0,1,6,1,87,90,0.967,no,0
+Kimo,Apaka,5,26,2024,16,35,30-somethings,male,asian,gay,HI,1,0,1,7,2,80,90,0.889,no,0
+Angela,Murray,6,26,2024,16,50,50+,female,white,non-lgbt,UT,1,2,0,7,3,73,90,0.811,no,0
+Leah,Peters,7,26,2024,16,26,20-somethings,female,white,non-lgbt,FL,2,1,0,1,3,73,90,0.811,no,0
+T'kor,Clottey,8,26,2024,16,23,20-somethings,female,black,non-lgbt,GA,0,1,0,1,1,66,90,0.733,no,0
+Quinn,Martin,9,26,2024,16,25,20-somethings,male,white,non-lgbt,NE,0,1,1,3,2,59,90,0.656,no,0
+Joseph,Rodriguez,10,26,2024,16,30,30-somethings,male,latinx,non-lgbt,FL,0,0,0,1,0,52,90,0.578,no,0
+Tucker,Des Lauriers,11,26,2024,16,30,30-somethings,male,white,non-lgbt,NY,4,1,2,5,7,45,90,0.5,no,0
+Brooklyn,Rivera,12,26,2024,16,34,30-somethings,female,white,non-lgbt,TX,0,0,0,1,0,38,90,0.422,no,0
+Cedric,Hodges,13,26,2024,16,21,20-somethings,male,black,non-lgbt,ID,0,1,0,1,1,31,90,0.344,no,0
+Kenney,Kelley,14,26,2024,16,52,50+,male,white,non-lgbt,MA,1,0,0,3,1,24,90,0.267,no,0
+Lisa,Weintraub,15,26,2024,16,33,30-somethings,female,white,non-lgbt,CA,1,0,0,2,1,17,90,0.189,no,0
+Matt,Hardeman,16,26,2024,16,25,20-somethings,male,asian,non-lgbt,GA,0,0,0,1,0,10,90,0.111,no,0
+Ashley,Hollis,1,27,2025,17,25,20-somethings,female,black,non-lgbt,NY,1,1,0,4,2,83,83,1,no,0
+Vince,Panaro,2,27,2025,17,34,30-somethings,male,white,non-lgbt,CA,0,4,1,4,5,83,83,1,no,0
+Morgan,Pope,3,27,2025,17,33,30-somethings,female,black,non-lgbt,CA,5,2,0,4,7,83,83,1,no,0
+Ava,Pearl,4,27,2025,17,24,20-somethings,female,white,non-lgbt,NY,0,1,1,5,2,80,83,0.964,no,0
+Keanu,Soto,5,27,2025,17,33,30-somethings,male,mixed,non-lgbt,TX,4,1,2,8,7,77,83,0.928,no,0
+Lauren,Domingue,6,27,2025,17,22,20-somethings,female,white,non-lgbt,LA,1,2,2,2,5,73,83,0.88,no,0
+Kelley,Jorgensen,7,27,2025,17,29,20-somethings,female,white,non-lgbt,SD,0,0,4,6,4,73,83,0.88,no,0
+Will,"""Will"" Williams",8,27,2025,17,50,50+,male,black,non-lgbt,NC,0,0,0,3,0,66,83,0.795,no,0
+Rachel,Reilly ◊,9,27,2025,17,40,40-somethings,female,white,non-lgbt,AL,0,1,0,0,1,60,83,0.723,no,0
+Mickey,Lee,10,27,2025,17,35,30-somethings,female,black,non-lgbt,GA,1,1,1,2,3,59,83,0.711,no,0
+Katherine,Woodman,11,27,2025,17,23,20-somethings,female,white,non-lgbt,SC,1,0,0,1,1,52,83,0.627,no,0
+Rylie,Jeffries,12,27,2025,17,27,20-somethings,male,white,non-lgbt,OK,0,1,1,1,2,45,83,0.542,no,0
+Zach,Cornell,13,27,2025,17,27,20-somethings,male,asian,non-lgbt,GA,0,0,0,1,0,38,83,0.458,no,0
+Jimmy,Heagerty,14,27,2025,17,25,20-somethings,male,white,gay,DC,0,1,0,1,1,31,83,0.373,no,0
+Adrian,Rocha,15,27,2025,17,23,20-somethings,male,latinx,non-lgbt,TX,0,0,1,2,1,24,83,0.289,no,0
+Amy,Bingham,16,27,2025,17,43,40-somethings,female,white,non-lgbt,CA,0,0,0,2,0,17,83,0.205,no,0
+Isaiah,"""Zae"" Frederich",17,27,2025,17,23,20-somethings,male,white,non-lgbt,UT,0,0,0,1,0,10,83,0.12,no,0
+Taylor,Brown,2,28,2026,17,27,20-somethings,female,black,non-lgbt,FL,1,1,0,7,2,87,87,1,no,0
+Drew,Campbell,3,28,2026,17,22,20-somethings,male,white,non-lgbt,CA,3,1,2,6,6,87,87,1,no,0
+Melody,Morris,5,28,2026,17,24,20-somethings,female,white,non-lgbt,AZ,0,1,1,4,2,77,87,0.885,no,0
+Yash,Patel,6,28,2026,17,24,20-somethings,male,asian,non-lgbt,Middlesex County,3,2,1,3,6,73,87,0.839,no,0
+Barrett,Pfeiffer,7,28,2026,17,27,20-somethings,male,white,non-lgbt,TX,0,1,0,2,1,73,87,0.839,no,0
+La La,Trice Verrett,9,28,2026,17,57,50+,female,black,non-lgbt,NJ,1,1,0,3,2,59,87,0.678,no,0
+Haley,Thogmartin,10,28,2026,17,29,20-somethings,female,white,non-lgbt,MO,0,1,1,2,2,53,87,0.609,no,0
+Mallory,Aurichio,11,28,2026,17,24,20-somethings,female,white,non-lgbt,Bergen County,1,0,1,3,2,52,87,0.598,no,0
+Kamuela,"""Kamu"" Kirk",12,28,2026,17,32,30-somethings,male,white,non-lgbt,AZ,1,1,0,1,2,45,87,0.517,no,0
+Chukwuemeka,"""Chuk"" Anyanwu",13,28,2026,17,27,20-somethings,male,black,non-lgbt,TX,0,0,1,1,1,38,87,0.437,no,0
+Lyric,Medeiros,14,28,2026,17,25,20-somethings,female,white,non-lgbt,HI,1,0,0,3,1,31,87,0.356,no,0
+Jason,De Puy,15,28,2026,17,35,30-somethings,male,latinx,gay,CA,0,0,2,2,2,24,87,0.276,no,0
+Jack,"""Rome"" Seymour",16,28,2026,17,28,20-somethings,male,white,non-lgbt,MI,0,0,1,1,1,17,87,0.195,no,0
+Ashley,Trail,17,28,2026,17,24,20-somethings,female,white,non-lgbt,IL,0,0,0,1,0,10,87,0.115,no,0
